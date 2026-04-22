@@ -1,0 +1,34 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tile" x1="48" y1="40" x2="208" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FEFFFE"/>
+      <stop offset="1" stop-color="#F5FAF8"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="78" y1="84" x2="182" y2="174" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#BEE8FF"/>
+      <stop offset="0.5" stop-color="#CFF6DE"/>
+      <stop offset="1" stop-color="#FFE8B8"/>
+    </linearGradient>
+    <filter id="shadow" x="20" y="16" width="216" height="224" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="8"/>
+      <feGaussianBlur stdDeviation="10"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.73 0 0 0 0 0.87 0 0 0 0 0.83 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="34" y="30" width="188" height="188" rx="62" fill="url(#tile)"/>
+    <path
+      d="M83 165C109 116 133 94 156 94C171 94 182 103 182 117C182 133 169 145 151 145C139 145 129 142 121 136C129 149 142 162 160 174"
+      stroke="url(#flow)"
+      stroke-width="22"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <circle cx="173" cy="87" r="8" fill="#FFF0B8"/>
+  </g>
+</svg>

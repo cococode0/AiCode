@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="7" y="7" width="50" height="50" rx="18" fill="#F6FBF8"/>
+  <path
+    d="M21 42C28 29 34 23 40 23C44 23 47 25 47 29C47 33 44 37 39 37C35 37 32 36 30 34C32 38 35 41 40 45"
+    stroke="url(#flow)"
+    stroke-width="8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="44" cy="20" r="3.5" fill="#FFC94D"/>
+  <defs>
+    <linearGradient id="flow" x1="21" y1="23" x2="44" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4DB8FF"/>
+      <stop offset="0.52" stop-color="#57D39A"/>
+      <stop offset="1" stop-color="#FFB84D"/>
+    </linearGradient>
+  </defs>
+</svg>
